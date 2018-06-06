@@ -2,8 +2,8 @@
 * [Quickstart](quickstart)
 * [Overview](overview)
 * Setup
-    * [Azure Setup]()
-    * [Dev Ma* chine Setup]()
+    * [Azure Setup](azure-setup)
+    * [Dev Machine Setup](dev-machine-setup)
 * [Usage](usage)
 * Commands
     * [Command List]()
