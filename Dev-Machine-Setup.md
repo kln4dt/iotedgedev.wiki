@@ -1,6 +1,6 @@
-Here's what you need to do to get Azure IoT Edge Dev Tool (aka `iotedgedev`) running on your dev machine. If you are using a separate Edge device, like a Raspberry Pi, you do not need to run all of these steps on your IoT Edge device, you can just use `iotedgectl` directly on the device. See the [IoT Edge Device Setup](iot-edge-device-setup) Wiki page for more information on setting up your Edge device.
+Here's what you need to do to get Azure IoT Edge Dev Tool (aka `iotedgedev`) running on your dev machine. If you are using a separate Edge device, like a Raspberry Pi, you do not need to run all of these steps on your IoT Edge device, you can just use `iotedgectl` directly on the device. See the [IoT Edge Device Setup](iot-edge-device-setup) wiki page for more information on setting up your Edge device.
 
-> Note: See the ["Test Coverage"](test-coverage) Wiki page to see what the IoT Edge Dev Tool has been tested with.
+> Note: See the ["Test Coverage"](test-coverage) wiki page to see what the IoT Edge Dev Tool has been tested with.
 
 #### IoT Edge Dev Container
 You can use the IoT Edge Dev Tool container to avoid having to install all the dependencies on your local dev machine.  
@@ -29,7 +29,7 @@ You can use the IoT Edge Dev Tool container to avoid having to install all the d
 
     `cd /iotedge`
 
-1. Skip all the install steps below and jump to the [Usage](usage) Wiki page.
+1. Skip all the install steps below and jump to the [Usage](usage) wiki page.
 
 #### Local Dev Machine Setup
 
