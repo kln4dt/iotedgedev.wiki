@@ -29,7 +29,7 @@ You can use the IoT Edge Dev Tool container to avoid having to install all the d
 
     `cd /iotedge`
 
-1. Skip all the install steps below and jump to the [Usage](#usage) section below.
+1. Skip all the install steps below and jump to the [Usage](usage) Wiki page.
 
 #### Local Dev Machine Setup
 
