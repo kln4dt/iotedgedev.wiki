@@ -91,7 +91,7 @@ You can use the IoT Edge Dev Tool container to avoid having to install all the d
         
 1. Install **System Dependencies**
 
-    > You can also run under a Python Virtual Environment.  See the [Python Virtual Environment Setup](#python-virtual-environment-setup) instructions below for details on how to set that up.
+    > You can also run under a Python Virtual Environment.  See the [Python Virtual Environment Setup](python-virtual-environment-setup) instructions page for details on how to set that up.
 
     1. System Dependencies
         1. Mac:
@@ -107,7 +107,7 @@ You can use the IoT Edge Dev Tool container to avoid having to install all the d
             ```
 1. Install **`iotedgedev`**
 
-    > You do not need to run this on the IoT Edge device. See the [IoT Edge Device Setup](#iot-edge-device-setup) section below for more information on setting up your IoT Edge device.
+    > You do not need to run this on the IoT Edge device. See the [IoT Edge Device Setup](iot-edge-device-setup) page for more information on setting up your IoT Edge device.
 
     ```
     pip install iotedgedev
