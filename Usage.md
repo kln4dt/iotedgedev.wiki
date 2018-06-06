@@ -88,7 +88,7 @@ This will print messages sent from the device specified in DEVICE_CONNECTION_STR
 npm i -g iothub-explorer
 ```
 
-> NOTE: iothub-explorer is included in the [IoT Edge Dev Container](#iot-edge-dev-container)
+> NOTE: iothub-explorer is included in the [IoT Edge Dev Container](dev-machine-setup/#iot-edge-dev-container)
 
 ### Step 6: Create a new Module
 
