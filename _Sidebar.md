@@ -12,4 +12,3 @@
 * [Python Virtual Environment Setup](python-virtual-environment-setup)
 * [Test Coverage](test-coverage)
 * [Troubleshooting](troubleshooting)
-* [Contributing](contributing)
