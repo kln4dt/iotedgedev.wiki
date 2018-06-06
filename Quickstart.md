@@ -2,7 +2,7 @@ Here is the absolute fastest way to get started with IoT Edge Dev. This quicksta
 
 Here's a 3 minute video walk-through of this Quickstart:
 
-[![Azure IoT Edge Dev Tool: Quickstart](assets/edgedevtoolquickstartsmall.png)](https://aka.ms/iotedgedevquickstart)
+[![Azure IoT Edge Dev Tool: Quickstart](https://github.com/Azure/iotedgedev/blob/master/assets/edgedevtoolquickstartsmall.png)](https://aka.ms/iotedgedevquickstart)
 
 The only thing you need to install is Docker. All of the other dev dependencies are included in the container. 
 
